@@ -1,1 +1,3 @@
-Welcome to lambda-addons wiki.
+Welcome to lambda's Add-ons wiki.
+
+![](https://dsfhwn81ohuli.cloudfront.net/MABVDN0IPRg/1/thumbnail.png?Expires=1442206800&Signature=eVLwQA3u~2Ntv5A1oQR-XOaofa87aHjsIviK0chG6U8CmeFYAjVCEuUolrWlh0ts-ueAfXZLntCq~-q40ZJHbL44EkTDaQOc1K01Fnr7Xwiw7X6KG0TRvQHIaGZZo94uqyYgWI6QJh8qUNApUkeHyxcbUzULBehOasi78Nd~eZ3MNNWdxqnSz6z6y4EBskPf6n1W4lu~on4nBA-GtgB7HFzOpovGmu0QKduf6JL~4zbfTGh1Uc6axybPwkBZJHPM1jIfYmuBZLWn608QwH4A-2eV6A0WoyHvsNrZLW4-lhr3LPcnZ1heXskBx-G461PVQHy24ZAWcVe1qhKdWeweuw__&Key-Pair-Id=APKAI6F2W6P23R2UF5NQ)
